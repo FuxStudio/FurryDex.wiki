@@ -2,7 +2,6 @@
 
 
 ```json
-
 {
 	"token": "Bot token", 
 	"clientId": "Bot ID",
@@ -23,6 +22,5 @@
 		"accesToken": "Imgure Access Token"
 	}
 }
-
 
 ```
