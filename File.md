@@ -1,28 +1,26 @@
 # Configuration file
 
 
-```js
+```json
 
 {
-	"token": "",
-	"clientId": "",
-	"guildId": "",
+	"token": "Bot token", 
+	"clientId": "Bot ID",
+	"guildId": "Bot guild",
 	"connection": {
 		"client": "mysql",
 		"connection": {
 			"host": "localhost",
 			"port": 3306,
-			"user": "",
-			"password": "",
-			"database": ""
+			"user": "DATABASE USERNAME",
+			"password": "DATABASE PASSWORD",
+			"database": "DATABASE NAME"
 		}
 	},
-	"api": 10001,
+	"api": 10001, 
 	"shard": true,
 	"imgur": {
-		"clientId": "",
-		"clientSecret": "",
-		"accesToken": ""
+		"accesToken": "Imgure Access Token"
 	}
 }
 
